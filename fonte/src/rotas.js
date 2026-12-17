@@ -31,7 +31,7 @@ export const paginasExame = [
     tituloSeo:
       "Biópsia transcirúrgica (congelação) veterinária em Fortaleza | IFVET",
     descricao:
-      "Biópsia por congelação feita no centro cirúrgico, junto com o cirurgião: avaliação intraoperatória de margens e da natureza da lesão, com resposta durante a cirurgia. Fortaleza-CE.",
+      "Biópsia por congelação feita no centro cirúrgico, junto com o cirurgião: margens avaliadas durante a cirurgia e diagnóstico confirmado na histopatologia.",
   },
   {
     caminho: "/necropsia-veterinaria/",

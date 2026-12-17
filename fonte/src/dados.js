@@ -97,15 +97,20 @@ export const exames = [
     titulo: "Biópsia transcirúrgica",
     subtitulo: "Congelação",
     simples:
-      "Feita durante a cirurgia, no próprio centro cirúrgico: nosso patologista vai até o local e trabalha junto com o cirurgião. Um fragmento da lesão é congelado e analisado na hora, e a resposta sai ainda durante o procedimento — por exemplo, se as margens estão livres ou se é preciso ampliar a retirada. Depois, a peça segue para a histopatologia de rotina, que confirma o diagnóstico.",
+      "Feita durante a cirurgia, no próprio centro cirúrgico: nosso patologista vai até o local e trabalha junto com o cirurgião. Um fragmento é congelado e analisado na hora, para avaliar se as margens estão livres ou se é preciso ampliar a retirada. O tipo da lesão, a malignidade e o grau nem sempre ficam definidos nessa etapa. Por isso, a peça segue para a histopatologia de rotina, que confirma o diagnóstico.",
     tecnico: [
       "Realizada in loco, no centro cirúrgico, junto com o cirurgião",
-      "Avaliação intraoperatória de margens cirúrgicas e da natureza da lesão",
+      "Avaliação intraoperatória das margens cirúrgicas",
+      "Indicação da natureza da lesão, quando o corte congelado permite",
       "Agendamento prévio com a equipe",
     ],
-    prazo: "Resposta durante a cirurgia",
+    limites: [
+      "O tipo da lesão, a subclassificação, a malignidade e o grau nem sempre podem ser definidos no corte congelado.",
+      "O resultado orienta a decisão durante a cirurgia e não substitui a histopatologia convencional, que confirma o diagnóstico.",
+    ],
+    prazo: "Margens avaliadas durante a cirurgia",
     paraTutor:
-      "Se o veterinário do seu animal indicar a congelação, nosso patologista acompanha a cirurgia e dá a resposta ali mesmo — por exemplo, se toda a lesão foi retirada. Depois, a peça vai para a histopatologia, que confirma o diagnóstico.",
+      "Se o veterinário do seu animal indicar a congelação, nosso patologista acompanha a cirurgia e avalia ali mesmo se as bordas da peça estão livres da lesão. Isso ajuda o cirurgião a decidir se precisa retirar mais tecido. Nem sempre dá para saber na hora qual é a lesão ou se ela é maligna: essa resposta vem depois, com a histopatologia.",
   },
   {
     id: "necropsia",
@@ -228,7 +233,7 @@ export const envio = [
     itens: [
       "Não é preciso enviar amostra: nosso patologista vai até o centro cirúrgico e realiza o exame in loco, junto com o cirurgião.",
       "Agende com antecedência pelo WhatsApp, informando data, horário, endereço da clínica e o tipo de cirurgia.",
-      "Conte o que precisa ser respondido durante o procedimento (avaliação de margens, natureza da lesão).",
+      "Conte o que precisa ser avaliado durante o procedimento: margens e, quando possível, a natureza da lesão.",
       "Depois da cirurgia, a peça vai em formol para a histopatologia de rotina, que confirma o diagnóstico.",
     ],
   },
@@ -442,7 +447,7 @@ export const perguntas = [
     exames: ["transcirurgica"],
     pergunta: "Como agendar uma biópsia transcirúrgica (congelação)?",
     resposta:
-      "Fale com a gente pelo WhatsApp com antecedência, informando data, horário e endereço da cirurgia e o que precisa ser avaliado (margens, natureza da lesão). Nosso patologista vai até o centro cirúrgico e faz o exame no local, junto com o cirurgião — não é preciso enviar amostra. Depois, a peça segue em formol para a histopatologia de rotina.",
+      "Fale com a gente pelo WhatsApp com antecedência, informando data, horário e endereço da cirurgia e o que precisa ser avaliado. Nosso patologista vai até o centro cirúrgico e faz o exame no local, junto com o cirurgião — não é preciso enviar amostra. Depois, a peça segue em formol para a histopatologia de rotina, que confirma o diagnóstico.",
   },
   {
     grupo: "vet",

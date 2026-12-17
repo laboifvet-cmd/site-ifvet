@@ -5,6 +5,7 @@ import {
   ClipboardList,
   Clock,
   FileCheck,
+  Info,
   MessageCircle,
   PawPrint,
   ShieldCheck,
@@ -101,6 +102,18 @@ export default function PaginaExame({ pagina }) {
                 </h3>
                 <ul className="bloco-lista">
                   {exame.laudoInforma.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </>
+            )}
+            {exame.limites && (
+              <>
+                <h3>
+                  <Info size={18} aria-hidden="true" /> Limites do exame
+                </h3>
+                <ul className="bloco-lista">
+                  {exame.limites.map((item) => (
                     <li key={item}>{item}</li>
                   ))}
                 </ul>
