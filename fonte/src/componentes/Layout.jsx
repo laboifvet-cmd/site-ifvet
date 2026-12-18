@@ -1,4 +1,5 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
+import { ArrowUp } from "lucide-react";
 import Cabecalho from "./Cabecalho.jsx";
 import Rodape, { WhatsFlutuante } from "./Rodape.jsx";
 import Estatisticas from "./Estatisticas.jsx";
@@ -38,6 +39,32 @@ function useRevelar() {
   }, []);
 }
 
+// Botão "voltar ao topo": aparece depois de rolar uma tela e meia, porque a
+// página inicial é longa, principalmente no celular.
+function VoltarTopo() {
+  const [mostrar, setMostrar] = useState(false);
+  useEffect(() => {
+    const aoRolar = () => setMostrar(window.scrollY > window.innerHeight * 1.5);
+    aoRolar();
+    window.addEventListener("scroll", aoRolar, { passive: true });
+    return () => window.removeEventListener("scroll", aoRolar);
+  }, []);
+  if (!mostrar) return null;
+  // Dentro de um <aside> nomeado, como o botão do WhatsApp (regra "region" do axe).
+  return (
+    <aside aria-label="Voltar ao topo">
+      <button
+        type="button"
+        className="voltar-topo"
+        aria-label="Voltar ao topo da página"
+        onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+      >
+        <ArrowUp size={20} aria-hidden="true" />
+      </button>
+    </aside>
+  );
+}
+
 export default function Layout({ base = "", children }) {
   useRevelar();
   return (
@@ -49,6 +76,7 @@ export default function Layout({ base = "", children }) {
       <main id="conteudo">{children}</main>
       <Rodape base={base} />
       <WhatsFlutuante />
+      <VoltarTopo />
       <Estatisticas />
     </>
   );

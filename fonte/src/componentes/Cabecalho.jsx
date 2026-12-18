@@ -86,7 +86,7 @@ export default function Cabecalho({ base = "" }) {
             ))}
             <LinkExterno
               href={links.laudos}
-              className="botao botao-roxo nav-cta"
+              className="botao botao-menta nav-cta"
               onClick={fechar}
             >
               <FileText size={18} aria-hidden="true" /> Acessar laudo

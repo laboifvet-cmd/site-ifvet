@@ -48,7 +48,7 @@
   border-radius: 50%;
   right: -220px;
   bottom: -320px;
-  background: radial-gradient(circle, rgba(106, 76, 245, 0.4), transparent 65%);
+  background: rgba(56, 22, 227, 0.35);
 }
 .secao-noite .container {
   position: relative;
@@ -114,7 +114,7 @@
 }
 .pagina-topo h1 {
   font-family: var(--serif);
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: -0.025em;
   font-size: clamp(36px, 4.4vw, 58px);
   line-height: 1.08;
@@ -131,8 +131,8 @@
   margin-top: 26px;
   padding: 9px 16px;
   border-radius: 999px;
-  background: #5ee6cf1f;
-  border: 1px solid #5ee6cf4d;
+  background: #1aecbb1f;
+  border: 1px solid #1aecbb4d;
   color: var(--menta);
   font-size: 14px;
   font-weight: 700;
@@ -234,7 +234,7 @@
 }
 .outros-exames h2 {
   font-family: var(--serif);
-  font-weight: 500;
+  font-weight: 600;
   font-size: clamp(26px, 2.6vw, 34px);
   margin-bottom: 24px;
 }
@@ -387,7 +387,7 @@
   grid-column: 1;
   color: var(--suave);
   font-size: 14px;
-  font-weight: 500;
+  font-weight: 600;
 }
 .glossario-grupo summary .sanfona-seta {
   grid-column: 2;
@@ -464,15 +464,23 @@
   text-decoration: underline;
   cursor: pointer;
 }
-/* Em tela larga o aviso fica à direita, ao lado do botão do WhatsApp: ali
-   o topo da página não tem botão nenhum embaixo dele. */
+/* Em tela larga o aviso vira um cartão compacto no canto direito, ao lado
+   do botão do WhatsApp: estreito, ele não cobre os botões do topo da página. */
 @media (min-width: 961px) {
   .aviso-cookies {
     left: auto;
     right: 96px;
     bottom: 20px;
     transform: none;
-    width: min(600px, 46vw);
+    width: 340px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    padding: 16px 18px;
+    font-size: 14px;
+  }
+  .aviso-cookies .botao {
+    flex: 1;
   }
 }
 /* Em tablet o aviso é centralizado; o botão do WhatsApp sobe enquanto
@@ -500,7 +508,7 @@
   }
   .aviso-cookies .botao {
     flex: 1;
-    min-height: 38px;
+    min-height: 44px;
   }
 }
 
