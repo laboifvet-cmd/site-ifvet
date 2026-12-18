@@ -53,18 +53,26 @@ function Hero() {
       <div className="hero-fundo" aria-hidden="true" />
       <div className="container hero-grid">
         <div className="hero-texto">
-          <span className="selo-hero">
-            <span className="ponto" /> Patologia veterinária · Fortaleza-CE
+          <span className="sobretitulo claro">
+            Patologia veterinária · Fortaleza-CE
           </span>
-          <h1>
-            Clareza no diagnóstico, para quem <em>trata</em> e para quem{" "}
-            <em>cuida</em>.
-          </h1>
+          <h1>Clareza no diagnóstico, para quem trata e para quem cuida.</h1>
           <p className="hero-lead">
             Analisamos as amostras que o veterinário coleta do seu animal — em
             citologias, biópsias e necropsias — e entregamos um laudo claro,
             que ajuda a escolher o melhor tratamento.
           </p>
+          {/* Uma ação principal (laudo) e uma secundária (requisição), logo
+              abaixo do texto: no celular as duas aparecem na primeira tela. */}
+          <div className="hero-acoes">
+            <LinkExterno href={links.laudos} className="botao botao-menta">
+              <KeyRound size={18} aria-hidden="true" /> Acessar laudo
+            </LinkExterno>
+            <LinkExterno href={links.requisicao} className="botao botao-vazado">
+              <ClipboardList size={18} aria-hidden="true" /> Requisição de
+              exames
+            </LinkExterno>
+          </div>
           <p className="hero-pergunta">Como podemos ajudar você?</p>
           <div className="hero-caminhos">
             <a href="#tutores" className="caminho">
@@ -88,17 +96,13 @@ function Hero() {
               <ArrowRight size={20} className="caminho-seta" aria-hidden="true" />
             </a>
           </div>
-          <div className="hero-acoes">
-            <LinkExterno href={links.laudos} className="botao botao-menta">
-              <KeyRound size={18} aria-hidden="true" /> Acessar laudo
-            </LinkExterno>
-            <LinkExterno href={links.requisicao} className="link-claro">
-              <ClipboardList size={18} aria-hidden="true" /> Requisição de
-              exames
-            </LinkExterno>
-          </div>
         </div>
+        {/* Foto em círculo, com círculos ao redor: o grafismo vem dos quatro
+            círculos do símbolo da marca (guia da marca IFVET). */}
         <div className="hero-visual">
+          <span className="hero-circulo hero-circulo-a" aria-hidden="true" />
+          <span className="hero-circulo hero-circulo-b" aria-hidden="true" />
+          <span className="hero-circulo hero-circulo-c" aria-hidden="true" />
           <div className="hero-foto">
             <img
               src="/assets/cao-atendimento.webp"
@@ -107,22 +111,6 @@ function Hero() {
               height="709"
               fetchPriority="high"
             />
-          </div>
-          <div className="flutuante flutuante-laudo" aria-hidden="true">
-            <span className="flutuante-icone">
-              <CircleCheck size={20} />
-            </span>
-            <span>
-              <strong>Laudo liberado</strong>
-              <small>Disponível na Área do Cliente</small>
-            </span>
-          </div>
-          <div className="flutuante flutuante-google">
-            <Estrelas tamanho={15} />
-            <span>
-              <strong>{google.nota}</strong> no Google
-            </span>
-            <small>{google.avaliacoes} avaliações</small>
           </div>
         </div>
       </div>

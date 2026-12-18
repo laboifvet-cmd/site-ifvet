@@ -15,9 +15,9 @@ const { render, rotasParaGerar, SITE } = await import(
 
 const modelo = fs.readFileSync(path.join(dist, "index.html"), "utf-8");
 
-// Pré-carrega as duas fontes principais (subconjunto latino).
+// Pré-carrega a fonte da marca, Exo 2 (subconjunto latino).
 const arquivos = fs.readdirSync(path.join(dist, "assets"));
-const fontes = [/^inter-latin-wght-normal-.*\.woff2$/, /^source-serif-4-latin-wght-normal-.*\.woff2$/]
+const fontes = [/^exo-2-latin-wght-normal-.*\.woff2$/]
   .map((padrao) => arquivos.find((a) => padrao.test(a)))
   .filter(Boolean)
   .map(
