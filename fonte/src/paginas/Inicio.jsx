@@ -58,9 +58,9 @@ function Hero() {
           </span>
           <h1>Clareza no diagnóstico, para quem trata e para quem cuida.</h1>
           <p className="hero-lead">
-            Analisamos as amostras que o veterinário coleta do seu animal — em
-            citologias, biópsias e necropsias — e entregamos um laudo claro,
-            que ajuda a escolher o melhor tratamento.
+            Analisamos citologias, biópsias e necropsias e entregamos um laudo
+            claro, que ajuda o veterinário a definir o diagnóstico e o próximo
+            passo.
           </p>
           {/* Uma ação principal (laudo) e uma secundária (requisição), logo
               abaixo do texto: no celular as duas aparecem na primeira tela. */}
